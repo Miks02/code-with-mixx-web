@@ -12,6 +12,7 @@ import {
   faSolidGear,
   faSolidMoneyBillTransfer,
   faSolidUserGraduate,
+  faSolidClipboardList,
 } from '@ng-icons/font-awesome/solid';
 import { SidebarLink } from '../sidebar-link/sidebar-link';
 import { RouterLink } from '@angular/router';
@@ -26,6 +27,7 @@ const ADMIN_LINKS = [
   { name: 'Upiti', icon: 'faSolidEnvelope', navigateTo: '/admin/inquiries' },
   { name: 'Finansije', icon: 'faSolidMoneyBillTransfer', navigateTo: '/admin/payments' },
   { name: 'Podešavanje', icon: 'faSolidGear', navigateTo: '/admin/settings' },
+  { name: 'Zadaci', icon: 'faSolidClipboardList', navigateTo: '/admin/assignments' },
 ];
 
 const STUDENT_LINKS = [
@@ -51,6 +53,7 @@ const STUDENT_LINKS = [
       faSolidArrowLeftLong,
       faSolidBook,
       faSolidMoneyBillTransfer,
+      faSolidClipboardList,
     }),
   ],
   selector: 'app-sidebar',

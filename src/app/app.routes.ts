@@ -152,6 +152,14 @@ export const routes: Routes = [
         path: 'payments',
         loadChildren: () => import('@features/payments').then((m) => m.PAYMENTS_ADMIN_ROUTES),
       },
+      {
+        data: {
+          heading: 'Zadaci',
+          preloading: 'admin'
+        },
+        path: 'assignments',
+        loadChildren: () => import('@features/assignments').then((m) => m.ASSIGNMENTS_ADMIN_ROUTES)
+      }
     ],
   },
   {

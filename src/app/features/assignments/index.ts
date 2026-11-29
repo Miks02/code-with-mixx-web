@@ -1,0 +1,1 @@
+export { ASSIGNMENTS_ADMIN_ROUTES } from '@features/assignments/admin/assignments-admin.routes';
