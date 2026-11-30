@@ -4,7 +4,6 @@ import { NgIcon, provideIcons } from '@ng-icons/core';
 import {
   faSolidBoxArchive,
   faSolidCalendarCheck,
-  faSolidCalendarPlus,
   faSolidCoins,
   faSolidFile,
   faSolidMoneyBillWave,
@@ -76,7 +75,6 @@ const STATUS_CLASSES: Record<ReservationStatus, StatusClasses> = {
     provideIcons({
       faSolidBoxArchive,
       faSolidCalendarCheck,
-      faSolidCalendarPlus,
       faSolidCoins,
       faSolidFile,
       faSolidMoneyBillWave,

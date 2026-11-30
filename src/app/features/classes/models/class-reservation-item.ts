@@ -12,6 +12,7 @@ export type ClassReservationItem = {
   discountRate: number;
   bonus: number;
   description: string | null;
+  reservedAt: string;
   createdAt: string;
   deletedAt: string | null;
   isHardDeletable: boolean;

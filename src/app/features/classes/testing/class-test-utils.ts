@@ -73,6 +73,7 @@ export function createClassReservation(
     discountRate: 0,
     bonus: 0,
     description: null,
+    reservedAt: '2026-10-01',
     createdAt: '2026-10-01T10:00:00Z',
     deletedAt: null,
     isHardDeletable: false,
